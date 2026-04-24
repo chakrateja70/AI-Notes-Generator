@@ -269,7 +269,7 @@ http://localhost:5173
 ## 🧩 Key Frontend Components
 
 * **NotesPanel** → Create, view, delete notes
-* **ChatPanel** → AI conversation + quiz trigger 
+* **ChatPanel** → AI conversation + quiz trigger
 * **SearchPanel** → Semantic search
 * **NotebookView** → Tab-based UI (Notes / Chat / Search)
 * **Dashboard** → Quiz analytics
